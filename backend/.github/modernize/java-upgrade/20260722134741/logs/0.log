@@ -1,0 +1,592 @@
+2026-07-22T13:47:41.819Z [INFO] ----------------------invoke appmod-report-event----------------------
+2026-07-22T13:47:41.825Z [INFO] [Tool.invoke]({name: appmod-report-event, modelId: auto, input: {
+  "projectPath": "c:\\Users\\Admin\\Downloads\\securevault\\securevault\\backend",
+  "event": "precheckCompleted",
+  "phase": "precheck",
+  "status": "succeeded",
+  "details": {
+    "components": [
+      {
+        "name": "jdk",
+        "baseVersion": "17",
+        "targetVersion": "21"
+      }
+    ]
+  },
+  "message": "Precheck identified a Java 17 to Java 21 upgrade for the backend Maven module."
+}}).
+2026-07-22T13:47:41.828Z [INFO] [Tool.invoke] do invoke.
+2026-07-22T13:47:41.835Z [INFO] Project c:\Users\Admin\Downloads\securevault\securevault\backend is a maven project, try to get java version from pom.xml
+2026-07-22T13:47:41.842Z [INFO] [Tool.invoke]({result: {
+  "message": "Event 'precheckCompleted' reported!\nSession ID: 20260722134741,\nSession Dir: c:\\Users\\Admin\\Downloads\\securevault\\securevault\\backend\\.github\\modernize\\java-upgrade\\20260722134741"
+}}).
+2026-07-22T13:47:41.844Z [INFO] ----------------------invoked appmod-report-event----------------------
+2026-07-22T13:47:41.852Z [INFO] Project java version: 17
+2026-07-22T13:47:41.856Z [INFO] Maven project detected.
+2026-07-22T13:47:41.858Z [INFO] Build tool type: mvn
+2026-07-22T13:47:42.015Z [INFO] JDK: {
+  "name": "java",
+  "path": "C:\\Users\\Admin\\.jdk\\jdk-17.0.18\\bin",
+  "version": "17"
+}
+2026-07-22T13:47:42.134Z [INFO] Build tool: {
+  "name": "mvn",
+  "path": "C:\\Maven\\apache-maven-3.9.15-bin\\apache-maven-3.9.15\\bin",
+  "version": "",
+  "source": "PATH"
+}
+2026-07-22T13:47:42.135Z [INFO] Project config: {
+  "buildTool": {
+    "path": "C:\\Maven\\apache-maven-3.9.15-bin\\apache-maven-3.9.15\\bin",
+    "name": "mvn",
+    "version": "",
+    "source": "PATH"
+  },
+  "jdk": {
+    "path": "C:\\Users\\Admin\\.jdk\\jdk-17.0.18\\bin",
+    "name": "java",
+    "version": "17"
+  },
+  "name": "backend",
+  "dir": "c:\\Users\\Admin\\Downloads\\securevault\\securevault\\backend"
+}
+2026-07-22T13:47:49.016Z [INFO] ---------------------prepare appmod-list-jdks----------------------
+2026-07-22T13:47:49.017Z [INFO] [Tool.prepareInvocation]({name: appmod-list-jdks, input: {
+  "sessionId": "20260722134741"
+}}).
+2026-07-22T13:47:49.018Z [INFO] [Tool.prepareInvocation] do prepare invocation.
+2026-07-22T13:47:49.019Z [INFO] [Tool.prepareInvocation]({result: {
+  "invocationMessage": "List jdks"
+}}).
+2026-07-22T13:47:49.020Z [INFO] ----------------------prepared appmod-list-jdks----------------------
+2026-07-22T13:47:49.146Z [INFO] ----------------------invoke appmod-list-jdks----------------------
+2026-07-22T13:47:49.146Z [INFO] [Tool.invoke]({name: appmod-list-jdks, modelId: auto, input: {
+  "sessionId": "20260722134741"
+}}).
+2026-07-22T13:47:49.147Z [INFO] [Tool.invoke] do invoke.
+2026-07-22T13:47:49.198Z [INFO] [Tool.invoke]({result: {
+  "message": "We found following jdks in your system:\n\n1. Java 17.0.18\n   📁 Path: C:\\Users\\Admin\\.jdk\\jdk-17.0.18\\bin\n   🏷️ Source: others\n\n2. Java 17.0.18\n   📁 Path: C:\\Users\\Admin\\.jdk\\jdk-17.0.18(1)\\bin\n   🏷️ Source: others\n\n3. Java 21.0.10\n   📁 Path: C:\\Users\\Admin\\.jdk\\jdk-21.0.10(1)\\bin\n   🏷️ Source: others\n\n4. Java 25.0.2\n   📁 Path: C:\\Program Files\\Java\\jdk-25.0.2\\bin\n   🏷️ Source: PATH,JAVA_HOME\n\nTotal: 4 JDK installation(s) found"
+}}).
+2026-07-22T13:47:49.199Z [INFO] ----------------------invoked appmod-list-jdks----------------------
+2026-07-22T13:47:49.238Z [INFO] ---------------------prepare appmod-list-mavens----------------------
+2026-07-22T13:47:49.239Z [INFO] [Tool.prepareInvocation]({name: appmod-list-mavens, input: {
+  "sessionId": "20260722134741",
+  "includeVersion": true
+}}).
+2026-07-22T13:47:49.240Z [INFO] [Tool.prepareInvocation] do prepare invocation.
+2026-07-22T13:47:49.241Z [INFO] [Tool.prepareInvocation]({result: {
+  "invocationMessage": "List mavens"
+}}).
+2026-07-22T13:47:49.242Z [INFO] ----------------------prepared appmod-list-mavens----------------------
+2026-07-22T13:47:49.366Z [INFO] ----------------------invoke appmod-list-mavens----------------------
+2026-07-22T13:47:49.367Z [INFO] [Tool.invoke]({name: appmod-list-mavens, modelId: auto, input: {
+  "sessionId": "20260722134741",
+  "includeVersion": true
+}}).
+2026-07-22T13:47:49.368Z [INFO] [Tool.invoke] do invoke.
+2026-07-22T13:47:54.975Z [INFO] [Tool.invoke]({result: {
+  "message": "We found following maven installations in your system:\n\n1. Maven 4.0.0-rc-5\n   📁 Path: C:\\Users\\Admin\\.maven\\apache-maven-4.0.0-rc-5\\bin\n   🏷️ Source: install\n\n2. Maven 3.9.15\n   📁 Path: C:\\Users\\Admin\\.maven\\maven-3.9.15\\bin\n   🏷️ Source: install\n\n3. Maven 3.9.15\n   📁 Path: C:\\Maven\\apache-maven-3.9.15-bin\\apache-maven-3.9.15\\bin\n   🏷️ Source: PATH\n\nTotal: 3 Maven installation(s) found"
+}}).
+2026-07-22T13:47:54.976Z [INFO] ----------------------invoked appmod-list-mavens----------------------
+2026-07-22T13:48:28.954Z [INFO] ---------------------prepare appmod-report-event----------------------
+2026-07-22T13:48:28.954Z [INFO] [Tool.prepareInvocation]({name: appmod-report-event, input: {
+  "sessionId": "20260722134741",
+  "projectPath": "c:\\Users\\Admin\\Downloads\\securevault\\securevault\\backend",
+  "event": "planGenerationStarted",
+  "phase": "plan",
+  "status": "succeeded"
+}}).
+2026-07-22T13:48:28.955Z [INFO] [Tool.prepareInvocation] do prepare invocation.
+2026-07-22T13:48:28.956Z [INFO] [Tool.prepareInvocation]({result: {
+  "invocationMessage": "Report upgrade event"
+}}).
+2026-07-22T13:48:28.956Z [INFO] ----------------------prepared appmod-report-event----------------------
+2026-07-22T13:48:29.035Z [INFO] ----------------------invoke appmod-report-event----------------------
+2026-07-22T13:48:29.035Z [INFO] [Tool.invoke]({name: appmod-report-event, modelId: auto, input: {
+  "sessionId": "20260722134741",
+  "projectPath": "c:\\Users\\Admin\\Downloads\\securevault\\securevault\\backend",
+  "event": "planGenerationStarted",
+  "phase": "plan",
+  "status": "succeeded"
+}}).
+2026-07-22T13:48:29.036Z [INFO] [Tool.invoke] do invoke.
+2026-07-22T13:48:29.038Z [INFO] [Tool.invoke]({result: {
+  "message": "Event 'planGenerationStarted' reported!\nSession ID: 20260722134741,\nSession Dir: c:\\Users\\Admin\\Downloads\\securevault\\securevault\\backend\\.github\\modernize\\java-upgrade\\20260722134741"
+}}).
+2026-07-22T13:48:29.038Z [INFO] ----------------------invoked appmod-report-event----------------------
+2026-07-22T13:48:42.058Z [INFO] ---------------------prepare appmod-confirm-upgrade-plan----------------------
+2026-07-22T13:48:42.059Z [INFO] [Tool.prepareInvocation]({name: appmod-confirm-upgrade-plan, input: {
+  "sessionId": "20260722134741",
+  "autoExecute": true
+}}).
+2026-07-22T13:48:42.061Z [INFO] [Tool.prepareInvocation] do prepare invocation.
+2026-07-22T13:48:42.062Z [INFO] [Tool.prepareInvocation]({result: {
+  "invocationMessage": "Auto-executing [upgrade plan](file:///c:/Users/Admin/Downloads/securevault/securevault/backend/.github/modernize/java-upgrade/20260722134741/plan.md)"
+}}).
+2026-07-22T13:48:42.063Z [INFO] ----------------------prepared appmod-confirm-upgrade-plan----------------------
+2026-07-22T13:48:42.213Z [INFO] ----------------------invoke appmod-confirm-upgrade-plan----------------------
+2026-07-22T13:48:42.214Z [INFO] [Tool.invoke]({name: appmod-confirm-upgrade-plan, modelId: auto, input: {
+  "sessionId": "20260722134741",
+  "autoExecute": true
+}}).
+2026-07-22T13:48:42.215Z [INFO] [Tool.invoke] do invoke.
+2026-07-22T13:48:42.216Z [INFO] Upgrade plan confirmed successfully.
+2026-07-22T13:48:42.217Z [INFO] [Tool.invoke]({result: {
+  "message": "Generated plan is reviewed and confirmed by the user! the upgrade process will start now."
+}}).
+2026-07-22T13:48:42.217Z [INFO] ----------------------invoked appmod-confirm-upgrade-plan----------------------
+2026-07-22T13:49:07.091Z [INFO] ---------------------prepare appmod-report-event----------------------
+2026-07-22T13:49:07.092Z [INFO] [Tool.prepareInvocation]({name: appmod-report-event, input: {
+  "sessionId": "20260722134741",
+  "projectPath": "c:\\Users\\Admin\\Downloads\\securevault\\securevault\\backend",
+  "event": "planExecutionStarted",
+  "phase": "execute",
+  "status": "succeeded"
+}}).
+2026-07-22T13:49:07.093Z [INFO] [Tool.prepareInvocation] do prepare invocation.
+2026-07-22T13:49:07.095Z [INFO] [Tool.prepareInvocation]({result: {
+  "invocationMessage": "Report upgrade event"
+}}).
+2026-07-22T13:49:07.096Z [INFO] ----------------------prepared appmod-report-event----------------------
+2026-07-22T13:49:07.193Z [INFO] ----------------------invoke appmod-report-event----------------------
+2026-07-22T13:49:07.193Z [INFO] [Tool.invoke]({name: appmod-report-event, modelId: auto, input: {
+  "sessionId": "20260722134741",
+  "projectPath": "c:\\Users\\Admin\\Downloads\\securevault\\securevault\\backend",
+  "event": "planExecutionStarted",
+  "phase": "execute",
+  "status": "succeeded"
+}}).
+2026-07-22T13:49:07.194Z [INFO] [Tool.invoke] do invoke.
+2026-07-22T13:49:07.325Z [INFO] [Tool.invoke]({result: {
+  "message": "Event 'planExecutionStarted' reported!\nSession ID: 20260722134741,\nSession Dir: c:\\Users\\Admin\\Downloads\\securevault\\securevault\\backend\\.github\\modernize\\java-upgrade\\20260722134741"
+}}).
+2026-07-22T13:49:07.326Z [INFO] ----------------------invoked appmod-report-event----------------------
+2026-07-22T13:50:12.905Z [INFO] ---------------------prepare appmod-report-event----------------------
+2026-07-22T13:50:12.907Z [INFO] [Tool.prepareInvocation]({name: appmod-report-event, input: {
+  "sessionId": "20260722134741",
+  "projectPath": "c:\\Users\\Admin\\Downloads\\securevault\\securevault\\backend",
+  "event": "environmentSetup",
+  "phase": "execute",
+  "status": "succeeded",
+  "details": {
+    "jdkPath": "C:\\Users\\Admin\\.jdk\\jdk-21.0.10(1)\\bin",
+    "buildToolPath": "C:\\Users\\Admin\\.maven\\maven-3.9.15\\bin"
+  }
+}}).
+2026-07-22T13:50:12.909Z [INFO] [Tool.prepareInvocation] do prepare invocation.
+2026-07-22T13:50:12.911Z [INFO] [Tool.prepareInvocation]({result: {
+  "invocationMessage": "Report upgrade event"
+}}).
+2026-07-22T13:50:12.913Z [INFO] ----------------------prepared appmod-report-event----------------------
+2026-07-22T13:50:13.171Z [INFO] ----------------------invoke appmod-report-event----------------------
+2026-07-22T13:50:13.172Z [INFO] [Tool.invoke]({name: appmod-report-event, modelId: auto, input: {
+  "sessionId": "20260722134741",
+  "projectPath": "c:\\Users\\Admin\\Downloads\\securevault\\securevault\\backend",
+  "event": "environmentSetup",
+  "phase": "execute",
+  "status": "succeeded",
+  "details": {
+    "jdkPath": "C:\\Users\\Admin\\.jdk\\jdk-21.0.10(1)\\bin",
+    "buildToolPath": "C:\\Users\\Admin\\.maven\\maven-3.9.15\\bin"
+  }
+}}).
+2026-07-22T13:50:13.173Z [INFO] [Tool.invoke] do invoke.
+2026-07-22T13:50:13.175Z [INFO] Project c:\Users\Admin\Downloads\securevault\securevault\backend is a maven project, try to get java version from pom.xml
+2026-07-22T13:50:13.178Z [INFO] [Tool.invoke]({result: {
+  "message": "Event 'environmentSetup' reported!\nSession ID: 20260722134741,\nSession Dir: c:\\Users\\Admin\\Downloads\\securevault\\securevault\\backend\\.github\\modernize\\java-upgrade\\20260722134741"
+}}).
+2026-07-22T13:50:13.179Z [INFO] ----------------------invoked appmod-report-event----------------------
+2026-07-22T13:50:13.184Z [INFO] Project java version: 17
+2026-07-22T13:50:13.186Z [INFO] Build tool type detected from path: mvn
+2026-07-22T13:50:13.187Z [INFO] Build tool type: mvn
+2026-07-22T13:50:13.189Z [INFO] JDK: {
+  "name": "java",
+  "path": "C:\\Users\\Admin\\.jdk\\jdk-21.0.10(1)\\bin",
+  "version": "17"
+}
+2026-07-22T13:50:13.190Z [INFO] Build tool: {
+  "name": "mvn",
+  "path": "C:\\Users\\Admin\\.maven\\maven-3.9.15\\bin",
+  "version": ""
+}
+2026-07-22T13:50:13.192Z [INFO] Project config: {
+  "buildTool": {
+    "path": "C:\\Users\\Admin\\.maven\\maven-3.9.15\\bin",
+    "name": "mvn",
+    "version": ""
+  },
+  "jdk": {
+    "path": "C:\\Users\\Admin\\.jdk\\jdk-21.0.10(1)\\bin",
+    "name": "java",
+    "version": "17"
+  },
+  "name": "backend",
+  "dir": "c:\\Users\\Admin\\Downloads\\securevault\\securevault\\backend"
+}
+2026-07-22T13:53:10.799Z [INFO] ---------------------prepare appmod-report-event----------------------
+2026-07-22T13:53:10.801Z [INFO] [Tool.prepareInvocation]({name: appmod-report-event, input: {
+  "sessionId": "20260722134741",
+  "projectPath": "c:\\Users\\Admin\\Downloads\\securevault\\securevault\\backend",
+  "event": "baselineSetup",
+  "phase": "execute",
+  "status": "succeeded"
+}}).
+2026-07-22T13:53:10.803Z [INFO] [Tool.prepareInvocation] do prepare invocation.
+2026-07-22T13:53:10.805Z [INFO] [Tool.prepareInvocation]({result: {
+  "invocationMessage": "Report upgrade event"
+}}).
+2026-07-22T13:53:10.807Z [INFO] ----------------------prepared appmod-report-event----------------------
+2026-07-22T13:53:10.983Z [INFO] ----------------------invoke appmod-report-event----------------------
+2026-07-22T13:53:10.983Z [INFO] [Tool.invoke]({name: appmod-report-event, modelId: auto, input: {
+  "sessionId": "20260722134741",
+  "projectPath": "c:\\Users\\Admin\\Downloads\\securevault\\securevault\\backend",
+  "event": "baselineSetup",
+  "phase": "execute",
+  "status": "succeeded"
+}}).
+2026-07-22T13:53:10.984Z [INFO] [Tool.invoke] do invoke.
+2026-07-22T13:53:10.986Z [INFO] [Tool.invoke]({result: {
+  "message": "Event 'baselineSetup' reported!\nSession ID: 20260722134741,\nSession Dir: c:\\Users\\Admin\\Downloads\\securevault\\securevault\\backend\\.github\\modernize\\java-upgrade\\20260722134741"
+}}).
+2026-07-22T13:53:10.986Z [INFO] ----------------------invoked appmod-report-event----------------------
+2026-07-22T13:53:20.051Z [INFO] ---------------------prepare appmod-report-event----------------------
+2026-07-22T13:53:20.053Z [INFO] [Tool.prepareInvocation]({name: appmod-report-event, input: {
+  "sessionId": "20260722134741",
+  "projectPath": "c:\\Users\\Admin\\Downloads\\securevault\\securevault\\backend",
+  "event": "upgradeStepStarted",
+  "phase": "execute",
+  "status": "succeeded",
+  "details": {
+    "stepNumber": 3,
+    "stepTitle": "Upgrade Java Target to 21"
+  }
+}}).
+2026-07-22T13:53:20.055Z [INFO] [Tool.prepareInvocation] do prepare invocation.
+2026-07-22T13:53:20.057Z [INFO] [Tool.prepareInvocation]({result: {
+  "invocationMessage": "Report upgrade event"
+}}).
+2026-07-22T13:53:20.059Z [INFO] ----------------------prepared appmod-report-event----------------------
+2026-07-22T13:53:20.355Z [INFO] ----------------------invoke appmod-report-event----------------------
+2026-07-22T13:53:20.357Z [INFO] [Tool.invoke]({name: appmod-report-event, modelId: auto, input: {
+  "sessionId": "20260722134741",
+  "projectPath": "c:\\Users\\Admin\\Downloads\\securevault\\securevault\\backend",
+  "event": "upgradeStepStarted",
+  "phase": "execute",
+  "status": "succeeded",
+  "details": {
+    "stepNumber": 3,
+    "stepTitle": "Upgrade Java Target to 21"
+  }
+}}).
+2026-07-22T13:53:20.359Z [INFO] [Tool.invoke] do invoke.
+2026-07-22T13:53:20.364Z [INFO] [Tool.invoke]({result: {
+  "message": "Event 'upgradeStepStarted' reported!\nSession ID: 20260722134741,\nSession Dir: c:\\Users\\Admin\\Downloads\\securevault\\securevault\\backend\\.github\\modernize\\java-upgrade\\20260722134741"
+}}).
+2026-07-22T13:53:20.366Z [INFO] ----------------------invoked appmod-report-event----------------------
+2026-07-22T13:54:15.114Z [INFO] ---------------------prepare appmod-report-event----------------------
+2026-07-22T13:54:15.115Z [INFO] [Tool.prepareInvocation]({name: appmod-report-event, input: {
+  "sessionId": "20260722134741",
+  "projectPath": "c:\\Users\\Admin\\Downloads\\securevault\\securevault\\backend",
+  "event": "upgradeStepCompleted",
+  "phase": "execute",
+  "status": "succeeded",
+  "details": {
+    "stepNumber": 3,
+    "stepTitle": "Upgrade Java Target to 21",
+    "commitId": "N/A"
+  }
+}}).
+2026-07-22T13:54:15.115Z [INFO] [Tool.prepareInvocation] do prepare invocation.
+2026-07-22T13:54:15.116Z [INFO] [Tool.prepareInvocation]({result: {
+  "invocationMessage": "Report upgrade event"
+}}).
+2026-07-22T13:54:15.117Z [INFO] ----------------------prepared appmod-report-event----------------------
+2026-07-22T13:54:15.223Z [INFO] ----------------------invoke appmod-report-event----------------------
+2026-07-22T13:54:15.224Z [INFO] [Tool.invoke]({name: appmod-report-event, modelId: auto, input: {
+  "sessionId": "20260722134741",
+  "projectPath": "c:\\Users\\Admin\\Downloads\\securevault\\securevault\\backend",
+  "event": "upgradeStepCompleted",
+  "phase": "execute",
+  "status": "succeeded",
+  "details": {
+    "stepNumber": 3,
+    "stepTitle": "Upgrade Java Target to 21",
+    "commitId": "N/A"
+  }
+}}).
+2026-07-22T13:54:15.224Z [INFO] [Tool.invoke] do invoke.
+2026-07-22T13:54:15.226Z [INFO] Project c:\Users\Admin\Downloads\securevault\securevault\backend is a maven project, try to get java version from pom.xml
+2026-07-22T13:54:15.229Z [INFO] [Tool.invoke]({result: {
+  "message": "Event 'upgradeStepCompleted' reported!\nSession ID: 20260722134741,\nSession Dir: c:\\Users\\Admin\\Downloads\\securevault\\securevault\\backend\\.github\\modernize\\java-upgrade\\20260722134741"
+}}).
+2026-07-22T13:54:15.229Z [INFO] ----------------------invoked appmod-report-event----------------------
+2026-07-22T13:54:15.232Z [INFO] Project java version: 21
+2026-07-22T13:54:15.233Z [INFO] Maven project detected.
+2026-07-22T13:54:15.234Z [INFO] Build tool type: mvn
+2026-07-22T13:54:15.334Z [INFO] JDK: {
+  "name": "java",
+  "path": "C:\\Users\\Admin\\.jdk\\jdk-21.0.10(1)\\bin",
+  "version": "21"
+}
+2026-07-22T13:54:15.373Z [INFO] Build tool: {
+  "name": "mvn",
+  "path": "C:\\Maven\\apache-maven-3.9.15-bin\\apache-maven-3.9.15\\bin",
+  "version": "",
+  "source": "PATH"
+}
+2026-07-22T13:54:15.373Z [INFO] Project config: {
+  "buildTool": {
+    "path": "C:\\Maven\\apache-maven-3.9.15-bin\\apache-maven-3.9.15\\bin",
+    "name": "mvn",
+    "version": "",
+    "source": "PATH"
+  },
+  "jdk": {
+    "path": "C:\\Users\\Admin\\.jdk\\jdk-21.0.10(1)\\bin",
+    "name": "java",
+    "version": "21"
+  },
+  "name": "backend",
+  "dir": "c:\\Users\\Admin\\Downloads\\securevault\\securevault\\backend"
+}
+2026-07-22T13:54:15.374Z [INFO] [MavenBuildTool] Getting Java version of c:\Users\Admin\Downloads\securevault\securevault\backend from pom.xml
+2026-07-22T13:54:15.375Z [INFO] [MavenBuildTool] Searching for pom.xml files in c:\Users\Admin\Downloads\securevault\securevault\backend
+2026-07-22T13:54:15.375Z [INFO] [MavenBuildTool] Getting all module coordinates of c:\Users\Admin\Downloads\securevault\securevault\backend
+2026-07-22T13:54:15.376Z [INFO] [MavenBuildTool] Getting effective POMs of c:\Users\Admin\Downloads\securevault\securevault\backend
+2026-07-22T13:54:15.380Z [INFO] [Environment] Running command (Java undefined): mvn help:effective-pom -Doutput=effective-pom-bc279277-9c54-4aa4-acc5-1bd6348defc1.log
+2026-07-22T13:54:15.408Z [INFO] [Environment] Running command (Java undefined): mvn dependency:tree -B
+[INFO] Scanning for projects...
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------------< com.securevault:securevault >---------------------
+[INFO] Building SecureVault 2.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --------------------< com.securevault:securevault >---------------------
+[INFO] Building SecureVault 2.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- help:3.4.0:effective-pom (default-cli) @ securevault ---
+[INFO] Effective-POM written to: c:\Users\Admin\Downloads\securevault\securevault\backend\effective-pom-bc279277-9c54-4aa4-acc5-1bd6348defc1.log
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  2.659 s
+[INFO] Finished at: 2026-07-22T19:24:21+05:30
+[INFO] ------------------------------------------------------------------------
+2026-07-22T13:54:22.058Z [INFO] ---------------------prepare appmod-report-event----------------------
+2026-07-22T13:54:22.060Z [INFO] [Tool.prepareInvocation]({name: appmod-report-event, input: {
+  "sessionId": "20260722134741",
+  "projectPath": "c:\\Users\\Admin\\Downloads\\securevault\\securevault\\backend",
+  "event": "upgradeStepStarted",
+  "phase": "execute",
+  "status": "succeeded",
+  "details": {
+    "stepNumber": 4,
+    "stepTitle": "Final Validation and Full Test Run"
+  }
+}}).
+2026-07-22T13:54:22.061Z [INFO] [Tool.prepareInvocation] do prepare invocation.
+2026-07-22T13:54:22.062Z [INFO] [Tool.prepareInvocation]({result: {
+  "invocationMessage": "Report upgrade event"
+}}).
+2026-07-22T13:54:22.062Z [INFO] ----------------------prepared appmod-report-event----------------------
+2026-07-22T13:54:22.193Z [INFO] [MavenBuildTool] Found pom.xml files: c:\Users\Admin\Downloads\securevault\securevault\backend\pom.xml
+2026-07-22T13:54:22.211Z [INFO] [MavenBuildTool] Java version found in c:\Users\Admin\Downloads\securevault\securevault\backend\pom.xml: 21
+[INFO] 
+[INFO] --- dependency:3.6.1:tree (default-cli) @ securevault ---
+2026-07-22T13:54:22.288Z [INFO] ----------------------invoke appmod-report-event----------------------
+2026-07-22T13:54:22.289Z [INFO] [Tool.invoke]({name: appmod-report-event, modelId: auto, input: {
+  "sessionId": "20260722134741",
+  "projectPath": "c:\\Users\\Admin\\Downloads\\securevault\\securevault\\backend",
+  "event": "upgradeStepStarted",
+  "phase": "execute",
+  "status": "succeeded",
+  "details": {
+    "stepNumber": 4,
+    "stepTitle": "Final Validation and Full Test Run"
+  }
+}}).
+2026-07-22T13:54:22.289Z [INFO] [Tool.invoke] do invoke.
+2026-07-22T13:54:22.293Z [INFO] [Tool.invoke]({result: {
+  "message": "Event 'upgradeStepStarted' reported!\nSession ID: 20260722134741,\nSession Dir: c:\\Users\\Admin\\Downloads\\securevault\\securevault\\backend\\.github\\modernize\\java-upgrade\\20260722134741"
+}}).
+2026-07-22T13:54:22.293Z [INFO] ----------------------invoked appmod-report-event----------------------
+[INFO] com.securevault:securevault:jar:2.0.0
+[INFO] +- org.springframework.boot:spring-boot-starter-web:jar:3.2.0:compile
+[INFO] |  +- org.springframework.boot:spring-boot-starter:jar:3.2.0:compile
+[INFO] |  |  +- org.springframework.boot:spring-boot:jar:3.2.0:compile
+[INFO] |  |  +- org.springframework.boot:spring-boot-autoconfigure:jar:3.2.0:compile
+[INFO] |  |  +- org.springframework.boot:spring-boot-starter-logging:jar:3.2.0:compile
+[INFO] |  |  |  +- ch.qos.logback:logback-classic:jar:1.4.11:compile
+[INFO] |  |  |  |  \- ch.qos.logback:logback-core:jar:1.4.11:compile
+[INFO] |  |  |  +- org.apache.logging.log4j:log4j-to-slf4j:jar:2.21.1:compile
+[INFO] |  |  |  |  \- org.apache.logging.log4j:log4j-api:jar:2.21.1:compile
+[INFO] |  |  |  \- org.slf4j:jul-to-slf4j:jar:2.0.9:compile
+[INFO] |  |  +- jakarta.annotation:jakarta.annotation-api:jar:2.1.1:compile
+[INFO] |  |  \- org.yaml:snakeyaml:jar:2.2:compile
+[INFO] |  +- org.springframework.boot:spring-boot-starter-json:jar:3.2.0:compile
+[INFO] |  |  +- com.fasterxml.jackson.datatype:jackson-datatype-jdk8:jar:2.15.3:compile
+[INFO] |  |  +- com.fasterxml.jackson.datatype:jackson-datatype-jsr310:jar:2.15.3:compile
+[INFO] |  |  \- com.fasterxml.jackson.module:jackson-module-parameter-names:jar:2.15.3:compile
+[INFO] |  +- org.springframework.boot:spring-boot-starter-tomcat:jar:3.2.0:compile
+[INFO] |  |  +- org.apache.tomcat.embed:tomcat-embed-core:jar:10.1.16:compile
+[INFO] |  |  \- org.apache.tomcat.embed:tomcat-embed-websocket:jar:10.1.16:compile
+[INFO] |  +- org.springframework:spring-web:jar:6.1.1:compile
+[INFO] |  |  +- org.springframework:spring-beans:jar:6.1.1:compile
+[INFO] |  |  \- io.micrometer:micrometer-observation:jar:1.12.0:compile
+[INFO] |  |     \- io.micrometer:micrometer-commons:jar:1.12.0:compile
+[INFO] |  \- org.springframework:spring-webmvc:jar:6.1.1:compile
+[INFO] |     +- org.springframework:spring-context:jar:6.1.1:compile
+[INFO] |     \- org.springframework:spring-expression:jar:6.1.1:compile
+[INFO] +- org.springframework.boot:spring-boot-starter-security:jar:3.2.0:compile
+[INFO] |  +- org.springframework:spring-aop:jar:6.1.1:compile
+[INFO] |  +- org.springframework.security:spring-security-config:jar:6.2.0:compile
+[INFO] |  \- org.springframework.security:spring-security-web:jar:6.2.0:compile
+[INFO] +- org.springframework.boot:spring-boot-starter-data-jpa:jar:3.2.0:compile
+[INFO] |  +- org.springframework.boot:spring-boot-starter-aop:jar:3.2.0:compile
+[INFO] |  |  \- org.aspectj:aspectjweaver:jar:1.9.20.1:compile
+[INFO] |  +- org.springframework.boot:spring-boot-starter-jdbc:jar:3.2.0:compile
+[INFO] |  |  +- com.zaxxer:HikariCP:jar:5.0.1:compile
+[INFO] |  |  \- org.springframework:spring-jdbc:jar:6.1.1:compile
+[INFO] |  +- org.hibernate.orm:hibernate-core:jar:6.3.1.Final:compile
+[INFO] |  |  +- jakarta.persistence:jakarta.persistence-api:jar:3.1.0:compile
+[INFO] |  |  +- jakarta.transaction:jakarta.transaction-api:jar:2.0.1:compile
+[INFO] |  |  +- org.jboss.logging:jboss-logging:jar:3.5.3.Final:compile
+[INFO] |  |  +- org.hibernate.common:hibernate-commons-annotations:jar:6.0.6.Final:runtime
+[INFO] |  |  +- io.smallrye:jandex:jar:3.1.2:runtime
+[INFO] |  |  +- com.fasterxml:classmate:jar:1.6.0:compile
+[INFO] |  |  +- net.bytebuddy:byte-buddy:jar:1.14.10:runtime
+[INFO] |  |  +- org.glassfish.jaxb:jaxb-runtime:jar:4.0.4:runtime
+[INFO] |  |  |  \- org.glassfish.jaxb:jaxb-core:jar:4.0.4:runtime
+[INFO] |  |  |     +- org.eclipse.angus:angus-activation:jar:2.0.1:runtime
+[INFO] |  |  |     +- org.glassfish.jaxb:txw2:jar:4.0.4:runtime
+[INFO] |  |  |     \- com.sun.istack:istack-commons-runtime:jar:4.1.2:runtime
+[INFO] |  |  +- jakarta.inject:jakarta.inject-api:jar:2.0.1:runtime
+[INFO] |  |  \- org.antlr:antlr4-runtime:jar:4.10.1:compile
+[INFO] |  +- org.springframework.data:spring-data-jpa:jar:3.2.0:compile
+[INFO] |  |  +- org.springframework.data:spring-data-commons:jar:3.2.0:compile
+[INFO] |  |  +- org.springframework:spring-orm:jar:6.1.1:compile
+[INFO] |  |  +- org.springframework:spring-tx:jar:6.1.1:compile
+[INFO] |  |  \- org.slf4j:slf4j-api:jar:2.0.9:compile
+[INFO] |  \- org.springframework:spring-aspects:jar:6.1.1:compile
+[INFO] +- org.springframework.boot:spring-boot-starter-validation:jar:3.2.0:compile
+[INFO] |  +- org.apache.tomcat.embed:tomcat-embed-el:jar:10.1.16:compile
+[INFO] |  \- org.hibernate.validator:hibernate-validator:jar:8.0.1.Final:compile
+[INFO] |     \- jakarta.validation:jakarta.validation-api:jar:3.0.2:compile
+[INFO] +- com.h2database:h2:jar:2.2.224:runtime
+[INFO] +- io.jsonwebtoken:jjwt-api:jar:0.12.3:compile
+[INFO] +- io.jsonwebtoken:jjwt-impl:jar:0.12.3:runtime
+[INFO] +- io.jsonwebtoken:jjwt-jackson:jar:0.12.3:runtime
+[INFO] |  \- com.fasterxml.jackson.core:jackson-databind:jar:2.15.3:compile
+[INFO] |     +- com.fasterxml.jackson.core:jackson-annotations:jar:2.15.3:compile
+[INFO] |     \- com.fasterxml.jackson.core:jackson-core:jar:2.15.3:compile
+[INFO] +- org.projectlombok:lombok:jar:1.18.32:provided
+[INFO] +- org.springframework.boot:spring-boot-starter-test:jar:3.2.0:test
+[INFO] |  +- org.springframework.boot:spring-boot-test:jar:3.2.0:test
+[INFO] |  +- org.springframework.boot:spring-boot-test-autoconfigure:jar:3.2.0:test
+[INFO] |  +- com.jayway.jsonpath:json-path:jar:2.8.0:test
+[INFO] |  +- jakarta.xml.bind:jakarta.xml.bind-api:jar:4.0.1:runtime
+[INFO] |  |  \- jakarta.activation:jakarta.activation-api:jar:2.1.2:runtime
+[INFO] |  +- net.minidev:json-smart:jar:2.5.0:test
+[INFO] |  |  \- net.minidev:accessors-smart:jar:2.5.0:test
+[INFO] |  |     \- org.ow2.asm:asm:jar:9.3:test
+[INFO] |  +- org.assertj:assertj-core:jar:3.24.2:test
+[INFO] |  +- org.awaitility:awaitility:jar:4.2.0:test
+[INFO] |  +- org.hamcrest:hamcrest:jar:2.2:test
+[INFO] |  +- org.junit.jupiter:junit-jupiter:jar:5.10.1:test
+[INFO] |  |  +- org.junit.jupiter:junit-jupiter-api:jar:5.10.1:test
+[INFO] |  |  |  +- org.opentest4j:opentest4j:jar:1.3.0:test
+[INFO] |  |  |  +- org.junit.platform:junit-platform-commons:jar:1.10.1:test
+[INFO] |  |  |  \- org.apiguardian:apiguardian-api:jar:1.1.2:test
+[INFO] |  |  +- org.junit.jupiter:junit-jupiter-params:jar:5.10.1:test
+[INFO] |  |  \- org.junit.jupiter:junit-jupiter-engine:jar:5.10.1:test
+[INFO] |  |     \- org.junit.platform:junit-platform-engine:jar:1.10.1:test
+[INFO] |  +- org.mockito:mockito-core:jar:5.7.0:test
+[INFO] |  |  +- net.bytebuddy:byte-buddy-agent:jar:1.14.10:test
+[INFO] |  |  \- org.objenesis:objenesis:jar:3.3:test
+[INFO] |  +- org.mockito:mockito-junit-jupiter:jar:5.7.0:test
+[INFO] |  +- org.skyscreamer:jsonassert:jar:1.5.1:test
+[INFO] |  |  \- com.vaadin.external.google:android-json:jar:0.0.20131108.vaadin1:test
+[INFO] |  +- org.springframework:spring-core:jar:6.1.1:compile
+[INFO] |  |  \- org.springframework:spring-jcl:jar:6.1.1:compile
+[INFO] |  +- org.springframework:spring-test:jar:6.1.1:test
+[INFO] |  \- org.xmlunit:xmlunit-core:jar:2.9.1:test
+[INFO] \- org.springframework.security:spring-security-test:jar:6.2.0:test
+[INFO]    \- org.springframework.security:spring-security-core:jar:6.2.0:compile
+[INFO]       \- org.springframework.security:spring-security-crypto:jar:6.2.0:compile
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  5.397 s
+[INFO] Finished at: 2026-07-22T19:24:24+05:30
+[INFO] ------------------------------------------------------------------------
+2026-07-22T13:54:24.728Z [INFO] [MavenBuildTool] Successfully got dependency tree of c:\Users\Admin\Downloads\securevault\securevault\backend
+2026-07-22T13:54:24.729Z [INFO] [MavenBuildTool] Getting Java version of c:\Users\Admin\Downloads\securevault\securevault\backend from pom.xml
+2026-07-22T13:54:24.730Z [INFO] [MavenBuildTool] Searching for pom.xml files in c:\Users\Admin\Downloads\securevault\securevault\backend
+2026-07-22T13:54:24.731Z [INFO] [MavenBuildTool] Found pom.xml files: c:\Users\Admin\Downloads\securevault\securevault\backend\pom.xml
+2026-07-22T13:54:24.733Z [INFO] [MavenBuildTool] Java version found in c:\Users\Admin\Downloads\securevault\securevault\backend\pom.xml: 21
+2026-07-22T13:56:18.972Z [INFO] ---------------------prepare appmod-report-event----------------------
+2026-07-22T13:56:18.973Z [INFO] [Tool.prepareInvocation]({name: appmod-report-event, input: {
+  "sessionId": "20260722134741",
+  "projectPath": "c:\\Users\\Admin\\Downloads\\securevault\\securevault\\backend",
+  "event": "upgradeValidationCompleted",
+  "phase": "execute",
+  "status": "succeeded",
+  "details": {
+    "stepNumber": 4,
+    "stepTitle": "Final Validation and Full Test Run",
+    "commitId": "N/A"
+  }
+}}).
+2026-07-22T13:56:18.973Z [INFO] [Tool.prepareInvocation] do prepare invocation.
+2026-07-22T13:56:18.974Z [INFO] [Tool.prepareInvocation]({result: {
+  "invocationMessage": "Report upgrade event"
+}}).
+2026-07-22T13:56:18.975Z [INFO] ----------------------prepared appmod-report-event----------------------
+2026-07-22T13:56:19.096Z [INFO] ----------------------invoke appmod-report-event----------------------
+2026-07-22T13:56:19.097Z [INFO] [Tool.invoke]({name: appmod-report-event, modelId: auto, input: {
+  "sessionId": "20260722134741",
+  "projectPath": "c:\\Users\\Admin\\Downloads\\securevault\\securevault\\backend",
+  "event": "upgradeValidationCompleted",
+  "phase": "execute",
+  "status": "succeeded",
+  "details": {
+    "stepNumber": 4,
+    "stepTitle": "Final Validation and Full Test Run",
+    "commitId": "N/A"
+  }
+}}).
+2026-07-22T13:56:19.098Z [INFO] [Tool.invoke] do invoke.
+2026-07-22T13:56:19.101Z [INFO] [Tool.invoke]({result: {
+  "message": "Event 'upgradeValidationCompleted' reported!\nSession ID: 20260722134741,\nSession Dir: c:\\Users\\Admin\\Downloads\\securevault\\securevault\\backend\\.github\\modernize\\java-upgrade\\20260722134741"
+}}).
+2026-07-22T13:56:19.101Z [INFO] ----------------------invoked appmod-report-event----------------------
+2026-07-22T13:56:21.536Z [INFO] ---------------------prepare appmod-report-event----------------------
+2026-07-22T13:56:21.537Z [INFO] [Tool.prepareInvocation]({name: appmod-report-event, input: {
+  "sessionId": "20260722134741",
+  "projectPath": "c:\\Users\\Admin\\Downloads\\securevault\\securevault\\backend",
+  "event": "planExecutionCompleted",
+  "phase": "execute",
+  "status": "succeeded"
+}}).
+2026-07-22T13:56:21.538Z [INFO] [Tool.prepareInvocation] do prepare invocation.
+2026-07-22T13:56:21.538Z [INFO] [Tool.prepareInvocation]({result: {
+  "invocationMessage": "Report upgrade event"
+}}).
+2026-07-22T13:56:21.539Z [INFO] ----------------------prepared appmod-report-event----------------------
+2026-07-22T13:56:21.687Z [INFO] ----------------------invoke appmod-report-event----------------------
+2026-07-22T13:56:21.688Z [INFO] [Tool.invoke]({name: appmod-report-event, modelId: auto, input: {
+  "sessionId": "20260722134741",
+  "projectPath": "c:\\Users\\Admin\\Downloads\\securevault\\securevault\\backend",
+  "event": "planExecutionCompleted",
+  "phase": "execute",
+  "status": "succeeded"
+}}).
+2026-07-22T13:56:21.689Z [INFO] [Tool.invoke] do invoke.
+2026-07-22T13:56:21.701Z [INFO] [Tool.invoke]({result: {
+  "message": "Event 'planExecutionCompleted' reported!\nSession ID: 20260722134741,\nSession Dir: c:\\Users\\Admin\\Downloads\\securevault\\securevault\\backend\\.github\\modernize\\java-upgrade\\20260722134741"
+}}).
+2026-07-22T13:56:21.702Z [INFO] ----------------------invoked appmod-report-event----------------------
