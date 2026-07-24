@@ -1,3 +1,4 @@
+
 # 🔐 SecureVault — Encrypted Document Vault
 
 A full-stack encrypted document vault: files are AES-256-GCM encrypted at rest, organized
@@ -116,6 +117,24 @@ python3 -c "import base64, os; print(base64.b64encode(os.urandom(32)).decode())"
 | refresh_tokens      | id, user_id (FK), token, expiry_date, revoked |
 
 ---
+
+
+##Output (Screenshot)
+
+
+<img width="1919" height="1021" alt="Screenshot 2026-07-24 111437" src="https://github.com/user-attachments/assets/7ac9c94a-2ecc-412d-b086-b48a6ade5905" />
+
+<img width="1919" height="1022" alt="Screenshot 2026-07-24 111510" src="https://github.com/user-attachments/assets/16c07ba1-2793-457d-bee9-fffc2f0fd0c8" />
+
+<img width="1919" height="1021" alt="Screenshot 2026-07-24 111544" src="https://github.com/user-attachments/assets/9e0a3ef9-b82b-4dc9-9bff-20515bb2f5f6" />
+
+<img width="1919" height="1023" alt="Screenshot 2026-07-24 111622" src="https://github.com/user-attachments/assets/b0595391-714e-4394-b0c3-512392aebe7a" />
+
+<img width="1919" height="1018" alt="Screenshot 2026-07-24 111700" src="https://github.com/user-attachments/assets/cfc092cd-c4b0-4b10-8ce6-8d0062f2569c" />
+
+
+
+
 
 ## 📌 Notes
 
